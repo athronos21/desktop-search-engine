@@ -1,0 +1,48 @@
+Title: Introduction to Information Retrieval
+
+Information retrieval (IR) is the activity of obtaining information system resources
+that are relevant to an information need from a collection of those resources.
+
+The basic indexing process involves the following steps:
+
+1. Tokenization
+   Documents are split into individual words called tokens.
+   For example: "Friends, Romans, countrymen" becomes ["Friends", "Romans", "countrymen"]
+
+2. Normalization
+   Tokens are normalized by converting to lowercase, removing punctuation,
+   expanding abbreviations, and handling special characters.
+   Example: "U.S.A" -> "usa", "don't" -> "dont"
+
+3. Weighting
+   Each term is assigned a weight based on how important it is in a document.
+   TF (Term Frequency): how often a term appears in a document.
+   IDF (Inverse Document Frequency): how rare a term is across all documents.
+   TF-IDF = TF * IDF gives higher weight to rare but frequent terms.
+
+4. Stemming
+   Words are reduced to their root/base form using algorithms like Porter Stemmer.
+   Examples: "running" -> "run", "indexing" -> "index", "retrieval" -> "retriev"
+   This ensures that morphological variants of a word match the same index entry.
+
+5. Indexing
+   An inverted index is built that maps each term to the list of documents
+   containing that term. This allows fast full-text search across large collections.
+   Structure: term -> [doc1, doc2, doc3, ...]
+
+6. Querying
+   Users submit a query which goes through the same tokenization, normalization,
+   stemming pipeline. The processed query terms are then looked up in the inverted
+   index to retrieve matching documents ranked by relevance score.
+
+Key Concepts:
+- Inverted Index: A data structure mapping terms to document IDs
+- Posting List: The list of document IDs associated with a term
+- TF-IDF: Term Frequency - Inverse Document Frequency, a ranking metric
+- Boolean Retrieval: AND / OR / NOT operations on posting lists
+- Ranked Retrieval: Documents sorted by relevance score (TF-IDF)
+
+This desktop search engine implements the above pipeline using Python.
+The tokenizer splits text, normalization cleans tokens, stemming via NLTK
+reduces words to roots, weighting scores terms by TF-IDF, and the inverted
+index stores term-to-document mappings persistently as JSON.

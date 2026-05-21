@@ -1,0 +1,33 @@
+Title: Database Management Systems
+
+A database is an organized collection of structured data stored electronically.
+A Database Management System (DBMS) is software that manages databases.
+
+Types of Databases:
+
+1. Relational Databases (SQL)
+   Data is stored in tables with rows and columns.
+   Uses Structured Query Language (SQL) for querying.
+   Examples: MySQL, PostgreSQL, SQLite, Oracle, SQL Server
+
+2. NoSQL Databases
+   Designed for unstructured or semi-structured data.
+   Types include:
+   - Document stores: MongoDB, CouchDB
+   - Key-value stores: Redis, DynamoDB
+   - Column stores: Cassandra, HBase
+   - Graph databases: Neo4j
+
+3. In-Memory Databases
+   Data stored in RAM for ultra-fast access.
+   Examples: Redis, Memcached
+
+Key Concepts:
+- ACID properties: Atomicity, Consistency, Isolation, Durability
+- Indexing for fast query performance
+- Normalization to reduce data redundancy
+- Transactions and concurrency control
+- Backup and recovery strategies
+
+SQL is the standard language for relational database operations including
+SELECT, INSERT, UPDATE, DELETE, JOIN, and aggregate functions.

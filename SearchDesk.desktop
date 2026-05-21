@@ -1,0 +1,9 @@
+[Desktop Entry]
+Version=1.0
+Type=Application
+Name=SearchDesk
+Comment=Desktop Search Engine
+Exec=bash -c 'cd "/home/athronos/Desktop/Desktop based search engine" && PYTHONPATH="$(pwd)/desktop_search" desktop_search/venv/bin/python desktop_search/gui.py'
+Icon=system-search
+Terminal=false
+Categories=Utility;
